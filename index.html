@@ -3,14 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>I.R.Q Gaming | Official Download</title>
+    <title>I.R.Q Gaming | تحميل اللانشر الرسمي</title>
     <style>
+        /* إعدادات الخلفية والهيكل العام */
         body {
             margin: 0;
             padding: 0;
             background: radial-gradient(circle, #1a2a2a, #0b0f13);
             color: white;
-            font-family: 'Arial', sans-serif;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -18,74 +19,136 @@
             overflow: hidden;
         }
 
+        /* حاوية التصميم (البطاقة المركزية) */
         .card {
-            background: rgba(255, 255, 255, 0.05);
-            padding: 40px;
-            border-radius: 20px;
-            border: 1px solid rgba(0, 210, 211, 0.3);
+            background: rgba(255, 255, 255, 0.03);
+            padding: 50px 40px;
+            border-radius: 25px;
+            border: 1px solid rgba(0, 210, 211, 0.2);
             text-align: center;
-            backdrop-filter: blur(10px);
-            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
-            max-width: 400px;
+            backdrop-filter: blur(15px);
+            box-shadow: 0 25px 60px rgba(0,0,0,0.6);
+            max-width: 420px;
+            animation: fadeIn 1.2s ease-in-out;
         }
 
+        /* حركة ظهور الموقع */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* الشعار */
         .logo {
-            width: 120px;
-            margin-bottom: 20px;
-            filter: drop-shadow(0 0 10px #00d2d3);
+            width: 130px;
+            margin-bottom: 25px;
+            filter: drop-shadow(0 0 15px rgba(0, 210, 211, 0.5));
+            transition: transform 0.5s ease;
         }
 
+        .logo:hover {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        /* العنوان */
         h1 {
-            font-size: 32px;
-            margin-bottom: 10px;
-            letter-spacing: 2px;
+            font-size: 36px;
+            margin-bottom: 15px;
+            letter-spacing: 3px;
             color: #00d2d3;
+            font-weight: 900;
+            text-shadow: 0 0 10px rgba(0, 210, 211, 0.3);
         }
 
+        /* الوصف */
         p {
             color: #bdc3c7;
-            font-size: 14px;
-            line-height: 1.6;
-            margin-bottom: 30px;
+            font-size: 15px;
+            line-height: 1.8;
+            margin-bottom: 35px;
+            padding: 0 10px;
         }
 
+        /* زر التحميل الاحترافي */
         .download-btn {
             display: inline-block;
             background: linear-gradient(45deg, #00d2d3, #2e86de);
             color: white;
-            padding: 15px 35px;
+            padding: 18px 45px;
             border-radius: 50px;
             text-decoration: none;
             font-weight: bold;
-            font-size: 18px;
-            transition: 0.3s;
-            box-shadow: 0 10px 20px rgba(0, 210, 211, 0.3);
+            font-size: 20px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 10px 25px rgba(0, 210, 211, 0.4);
+            border: 1px solid rgba(255,255,255,0.1);
         }
 
         .download-btn:hover {
-            transform: scale(1.05);
-            box-shadow: 0 15px 30px rgba(0, 210, 211, 0.5);
+            transform: scale(1.08);
+            box-shadow: 0 15px 35px rgba(0, 210, 211, 0.6);
+            letter-spacing: 1px;
         }
 
+        .download-btn:active {
+            transform: scale(0.95);
+        }
+
+        /* رقم الإصدار والمعلومات */
         .version {
-            margin-top: 20px;
+            margin-top: 30px;
+            font-size: 12px;
+            color: rgba(255,255,255,0.3);
+            letter-spacing: 1px;
+            border-top: 1px solid rgba(255,255,255,0.05);
+            padding-top: 20px;
+        }
+
+        /* إشارة الخادم متصل */
+        .status {
+            display: flex;
+            align-items: center;
+            justify-content: center;
             font-size: 11px;
-            color: #555;
+            color: #2ecc71;
+            margin-top: 10px;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background-color: #2ecc71;
+            border-radius: 50%;
+            margin-left: 8px;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.2); }
+            100% { opacity: 1; transform: scale(1); }
         }
     </style>
 </head>
 <body>
 
     <div class="card">
-        <!-- تأكد أن اسم الصورة logo.png -->
+        <!-- شعار اللانشر -->
         <img src="logo.png" alt="I.R.Q Logo" class="logo">
+        
         <h1>I.R.Q GAMING</h1>
-        <p>استعد لتجربة قتالية فريدة. قم بتحميل النسخة الرسمية من لانشر I.R.Q الآن وابدأ المعركة.</p>
         
-        <!-- هنا الربط: تأكد أن اسم ملف اللانشر المضغوط هو Launcher_IRQ.zip -->
-        <a href="./Launcher_IRQ.zip" class="download-btn" download="Launcher_IRQ.zip">تنزيل اللانشر الآن</a>
+        <p>استعد لتجربة قتالية فريدة. قم بتحميل النسخة الرسمية والآمنة من لانشر I.R.Q الآن وانضم إلى ساحة المعركة.</p>
         
-        <div class="version">Version 1.0.2 Stable | Windows 10/11</div>
+        <!-- رابط التحميل المباشر من GitHub Releases -->
+        <a href="https://github.com/gokua7804-netizen/IRQ-Gaming/releases/download/untagged-9ee6f518445afc68ce21/Launcher_IRQ.zip" class="download-btn" download>تنزيل اللانشر الآن</a>
+
+        <div class="status">
+            <span class="status-dot"></span>
+            خوادم التحميل تعمل بكفاءة
+        </div>
+        
+        <div class="version">VERSION 1.0.2 STABLE | SECURED ACCESS</div>
     </div>
 
 </body>
